@@ -521,6 +521,17 @@ h2 em{font-style:normal;color:var(--gold);font-weight:400}
 .qotd-copy.copied{border-color:rgba(176,138,74,.7);color:var(--gold);background:rgba(234,220,192,.34)}
 .qotd-copy.copied svg{color:var(--gold)}
 .qotd-help{margin-top:11px;font-size:11.5px;letter-spacing:.02em;color:var(--muted)}
+.qotd-mini{display:flex;align-items:center;gap:14px;margin-top:16px;padding:14px 16px;border-radius:6px;background:linear-gradient(135deg,#FCE7D2 0%,#F7D6B8 100%);border:1px solid rgba(196,134,86,.38);color:var(--ink);box-shadow:0 20px 34px -26px rgba(150,94,52,.65);transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .35s var(--ease)}
+.qotd-mini:hover{transform:translateY(-2px);border-color:rgba(196,134,86,.7);box-shadow:0 24px 40px -24px rgba(150,94,52,.7)}
+.qotd-mini-ic{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(255,253,249,.78);border:1px solid rgba(196,134,86,.32);color:#A9643A}
+.qotd-mini-ic svg{width:19px;height:19px}
+.qotd-mini-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;line-height:1.5}
+.qotd-mini-kicker{font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:#A9643A}
+.qotd-mini-txt b{font-family:var(--serif);font-size:17px;font-weight:500;letter-spacing:.005em;color:var(--ink)}
+.qotd-mini-desc{font-size:11.5px;color:#7A5A42;letter-spacing:.01em}
+.qotd-mini-go{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:#FCE7D2;transition:transform .4s var(--ease)}
+.qotd-mini-go svg{width:14px;height:14px}
+.qotd-mini:hover .qotd-mini-go{transform:translate(2px,-2px)}
 
 /* ---------- footer ---------- */
 .footer{background:var(--ink-2);color:rgba(251,246,238,.45);border-top:1px solid rgba(251,246,238,.1);padding:28px 0}
@@ -590,6 +601,8 @@ h2 em{font-style:normal;color:var(--gold);font-weight:400}
   .qotd-card{padding:24px 20px 20px}
   .qotd-actions .btn{flex:1 1 auto;min-width:0;padding:0 16px}
   .qotd-meta{flex:1 1 100%}
+  .qotd-mini{padding:13px 14px;gap:12px}
+  .qotd-mini-txt b{font-size:16px}
   .tile,.quote-tile{scroll-snap-align:center}
   .quote-tile{grid-column:auto;aspect-ratio:3/4}
   .synopsis blockquote{padding-left:16px}
@@ -983,6 +996,20 @@ h2 em{font-style:normal;color:var(--gold);font-weight:400}
           </button>
         </div>
         <p class="qotd-help">쉰 문장이 돌아가며 나옵니다. 같은 문장이 연달아 나오지는 않아요.</p>
+
+        <a class="qotd-mini" href="https://pickle.com/s/qm078HcdMeqkh1ejlCRA5w" target="_blank" rel="noopener noreferrer" aria-label="미니앱 오늘의 문장 &amp; 감정 카드 체험하기 (새 창)">
+          <span class="qotd-mini-ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M8 9.5h8M8 14h5"/></svg>
+          </span>
+          <span class="qotd-mini-txt">
+            <span class="qotd-mini-kicker">Mini App · 무료 체험</span>
+            <b>오늘의 문장 &amp; 감정 카드</b>
+            <span class="qotd-mini-desc">매일 한 장 뽑기 + 한 줄 감정 메모 · 앱 없이 바로 체험</span>
+          </span>
+          <span class="qotd-mini-go" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </span>
+        </a>
       </div>
     </div>
   </section>
